@@ -5,3 +5,12 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; frame-src https://www.youtube-nocookie.com; connect-src 'self'; form-action 'self'; base-uri 'self'; frame-ancestors 'none'
+
+/client-intake.html
+  X-Robots-Tag: noindex, nofollow
+
+/intake-thanks.html
+  X-Robots-Tag: noindex, nofollow
+
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8

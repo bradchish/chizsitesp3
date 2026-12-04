@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /thanks.html
+Disallow: /intake-thanks.html
 
 Sitemap: https://chizsites.com/sitemap.xml
