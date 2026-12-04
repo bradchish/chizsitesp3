@@ -7,13 +7,15 @@ Plain HTML, CSS and a little JavaScript. No build step. Push to GitHub and Netli
 - Homepage, About, Our work and Photos rewritten for martial arts clubs, with a note that other small businesses are welcome.
 - Custom website design at an affordable rate replaces the old flat rate. No prices are listed anywhere; every job is quoted.
 - New pages: `martial-arts-website-design.html`, `karate-club-website-design.html`.
+- New `sitemap.html`: a visitor-facing site map that lists your claims and leads people to the main page. Linked from every footer.
+- Remote clients are mentioned on the homepage, About page and martial arts FAQ.
 - New private pages: `client-intake.html` (project questionnaire) and `intake-thanks.html`. Both are noindex.
 - Quote form has a "Martial art or style" field and martial arts options.
 
 ## SEO
 Kept as before: title tags, meta descriptions, canonical URLs, Open Graph/Twitter tags, schema.org data, the three Coffs Harbour keyword pages, robots.txt rules.
 
-Added: updated `sitemap.xml` (9 indexable pages), hreflang tags (en-AU), BreadcrumbList and FAQPage schema on the new pages, `knowsAbout` in the business schema, noindex headers for private pages, new social preview image and icons.
+Added: updated `sitemap.xml` (10 indexable pages, including the visitor-friendly `sitemap.html`), hreflang tags (en-AU), BreadcrumbList and FAQPage schema on the new pages, `knowsAbout` in the business schema, noindex headers for private pages, new social preview image and icons.
 
 After deploying:
 1. Add the site in Google Search Console and submit `https://chizsites.com/sitemap.xml`.
